@@ -1,0 +1,124 @@
+/* DompetKeluarga — lembar gaya orisinal: hijau daun, krem hangat, aksen kunyit. */
+:root {
+  --hijau: #1d5c3f;
+  --hijau-tua: #123d2a;
+  --hijau-muda: #e3f0e8;
+  --kunyit: #e9a13b;
+  --krem: #faf6ee;
+  --kertas: #ffffff;
+  --tinta: #22302a;
+  --abu: #6b7a72;
+  --garis: #dde5de;
+  --merah: #b3372f;
+  --merah-muda: #fbe9e7;
+  --biru: #2f6fb3;
+  --radius: 14px;
+  --bayang: 0 2px 10px rgba(18, 61, 42, .08);
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--krem); color: var(--tinta);
+  font-family: "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 16px; line-height: 1.55;
+}
+a { color: var(--hijau); }
+h1 { font-size: 1.7rem; line-height: 1.25; margin: .1rem 0 .4rem; }
+h2 { font-size: 1.25rem; margin: 0 0 .6rem; }
+h3 { font-size: 1.05rem; margin: 0 0 .4rem; }
+p { margin: .35rem 0 .8rem; }
+.muted { color: var(--abu); font-size: .92rem; }
+.small { font-size: .85rem; }
+.topbar {
+  display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1.2rem;
+  background: var(--hijau-tua); color: #fff; padding: .8rem 1.4rem;
+  position: sticky; top: 0; z-index: 10;
+}
+.brand { display: flex; align-items: baseline; gap: .5rem; color: #fff; text-decoration: none; }
+.brand-mark { color: var(--kunyit); font-size: 1.5rem; line-height: 1; }
+.brand-name { font-size: 1.3rem; font-weight: 800; letter-spacing: .2px; }
+.brand-tag { font-size: .8rem; color: #cfe4d6; }
+.mainnav { display: flex; flex-wrap: wrap; gap: .15rem; margin-left: auto; }
+.mainnav a {
+  color: #d7e8dc; text-decoration: none; padding: .45rem .8rem; border-radius: 999px;
+  font-weight: 600; font-size: .95rem;
+}
+.mainnav a:hover { background: rgba(255,255,255,.12); color: #fff; }
+.mainnav a.active { background: var(--kunyit); color: #2b1d05; }
+.top-actions { display: flex; align-items: center; gap: .7rem; }
+.month-label { color: #cfe4d6; font-weight: 600; font-size: .92rem; }
+.view { max-width: 1080px; margin: 0 auto; padding: 1.4rem 1.2rem 2rem; }
+.btn {
+  display: inline-block; border: 1px solid var(--hijau); background: var(--kertas); color: var(--hijau);
+  border-radius: 999px; padding: .5rem 1rem; font-weight: 700; font-size: .92rem; cursor: pointer;
+  text-decoration: none; font-family: inherit;
+}
+.btn:hover { background: var(--hijau-muda); }
+.btn-primary { background: var(--kunyit); border-color: var(--kunyit); color: #2b1d05; }
+.btn-primary:hover { background: #f2b45c; }
+.btn-danger { border-color: var(--merah); color: var(--merah); }
+.btn-danger:hover { background: var(--merah-muda); }
+.btn-small { padding: .3rem .7rem; font-size: .85rem; }
+.grid { display: grid; gap: 1rem; }
+.grid-3 { grid-template-columns: repeat(3, 1fr); }
+.grid-2 { grid-template-columns: repeat(2, 1fr); }
+.card {
+  background: var(--kertas); border: 1px solid var(--garis); border-radius: var(--radius);
+  padding: 1rem 1.1rem; box-shadow: var(--bayang); overflow-x: auto;
+}
+.card h2 { border-bottom: 1px solid var(--garis); padding-bottom: .5rem; }
+.stat-num { font-size: 1.7rem; font-weight: 800; letter-spacing: -.5px; }
+.stat-label { color: var(--abu); font-size: .88rem; font-weight: 600; text-transform: uppercase; letter-spacing: .4px; }
+.stat-delta { font-size: .88rem; font-weight: 700; }
+.up { color: var(--hijau); } .down { color: var(--merah); }
+.bar-track { height: 12px; background: #e8eee9; border-radius: 999px; overflow: hidden; }
+.bar-fill { height: 100%; background: var(--hijau); border-radius: 999px; }
+.bar-fill.over { background: var(--merah); }
+.bar-fill.warn { background: var(--kunyit); }
+.budget-row { display: grid; grid-template-columns: 1.4fr 2fr auto; gap: .6rem; align-items: center; padding: .55rem 0; border-bottom: 1px solid #eef2ee; }
+.budget-row:last-child { border-bottom: 0; }
+table { width: 100%; border-collapse: collapse; font-size: .95rem; }
+th, td { text-align: left; padding: .5rem .4rem; border-bottom: 1px solid #eef2ee; vertical-align: top; }
+th { color: var(--abu); font-size: .82rem; text-transform: uppercase; letter-spacing: .4px; }
+td.num, th.num { text-align: right; white-space: nowrap; }
+.tag {
+  display: inline-block; background: var(--hijau-muda); color: var(--hijau-tua);
+  border-radius: 999px; padding: .1rem .6rem; font-size: .8rem; font-weight: 700;
+}
+.tag.out { background: var(--merah-muda); color: var(--merah); }
+.tag.due { background: #fdf0d3; color: #7a5200; }
+.tag.paid { background: var(--hijau-muda); color: var(--hijau); }
+form .field { margin-bottom: .8rem; }
+label { display: block; font-weight: 700; font-size: .9rem; margin-bottom: .25rem; }
+input, select, textarea {
+  width: 100%; padding: .55rem .7rem; border: 1px solid #c9d4cb; border-radius: 10px;
+  font: inherit; background: #fff; color: var(--tinta);
+}
+input:focus, select:focus, textarea:focus { outline: 2px solid var(--kunyit); outline-offset: 1px; }
+.form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0 .9rem; }
+.toolbar { display: flex; flex-wrap: wrap; gap: .6rem; align-items: end; margin-bottom: .9rem; }
+.toolbar .field { margin-bottom: 0; min-width: 150px; flex: 1; }
+.notice {
+  background: #fdf0d3; border: 1px solid #ecd28a; border-radius: 10px; padding: .7rem .9rem; margin-bottom: 1rem;
+}
+.notice.good { background: var(--hijau-muda); border-color: #bcd8c6; }
+.tips li { margin-bottom: .35rem; }
+.chart-wrap { display: flex; gap: 1rem; align-items: center; flex-wrap: wrap; }
+.legend { list-style: none; margin: 0; padding: 0; font-size: .92rem; }
+.legend li { margin-bottom: .3rem; }
+.dot { display: inline-block; width: 11px; height: 11px; border-radius: 50%; margin-right: .4rem; }
+.footer { max-width: 1080px; margin: 0 auto; padding: 0 1.2rem 2rem; color: var(--abu); font-size: .88rem; }
+.footer a { color: var(--abu); }
+canvas { max-width: 100%; }
+@media (max-width: 760px) {
+  .grid-3, .grid-2, .form-grid { grid-template-columns: 1fr; }
+  .mainnav { order: 3; width: 100%; }
+  .mainnav a { padding: .4rem .6rem; font-size: .88rem; }
+  .topbar { padding: .7rem .9rem; }
+  .view { padding: 1rem .8rem 1.6rem; }
+  h1 { font-size: 1.4rem; }
+  .stat-num { font-size: 1.45rem; }
+  .budget-row { grid-template-columns: 1fr; gap: .2rem; }
+  table { font-size: .88rem; }
+  .hide-mobile { display: none; }
+}

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DompetKeluarga — Anggaran Rumah Tangga Keluarga Wijaya</title>
+<meta name="description" content="DompetKeluarga membantu Keluarga Wijaya mencatat pemasukan, pengeluaran, anggaran per kategori, tagihan, dan laporan bulanan — semua tersimpan di perangkat sendiri.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#/">
+    <span class="brand-mark" aria-hidden="true">◉</span>
+    <span class="brand-name">DompetKeluarga</span>
+    <span class="brand-tag">Anggaran Keluarga Wijaya</span>
+  </a>
+  <nav class="mainnav" aria-label="Navigasi utama">
+    <a href="#/" data-route="dashboard">Dashboard</a>
+    <a href="#/transaksi" data-route="transaksi">Transaksi</a>
+    <a href="#/anggaran" data-route="anggaran">Anggaran</a>
+    <a href="#/tagihan" data-route="tagihan">Tagihan</a>
+    <a href="#/laporan" data-route="laporan">Laporan</a>
+    <a href="#/pengaturan" data-route="pengaturan">Pengaturan</a>
+  </nav>
+  <div class="top-actions">
+    <span id="monthLabel" class="month-label">November 2026</span>
+    <a class="btn btn-primary" href="#/transaksi?baru=1">+ Tambah Transaksi</a>
+  </div>
+</header>
+<main id="view" class="view" aria-live="polite"></main>
+<footer class="footer">
+  <p><strong>DompetKeluarga</strong> — anggaran rumah tangga Keluarga Wijaya, November 2026. Data contoh tersimpan di peramban Anda (localStorage); tidak ada data yang dikirim ke mana pun.</p>
+  <p class="footer-links"><a href="#/">Dashboard</a> · <a href="#/transaksi">Transaksi</a> · <a href="#/anggaran">Anggaran</a> · <a href="#/tagihan">Tagihan</a> · <a href="#/laporan">Laporan</a> · <a href="#/pengaturan">Pengaturan</a></p>
+</footer>
+<script type="module" src="main.js"></script>
+</body>
+</html>
